@@ -1,0 +1,153 @@
+html{
+  scroll-behavior: smooth;
+}
+body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+    "header title"
+    "signup signup"
+    "video video"
+    "footer footer";
+  gap: 20px;
+  line-height: 2.6;
+  background: linear-gradient(135deg, #f8f9fa,#ffe6e6, #ffcccc);}
+#signup{
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius:20px; 
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+#signup form {
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+}
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Open+Sans&display=swap');
+
+h1, h2, h3 {
+  font-family: 'Montserrat', sans-serif;
+  margin-bottom: 10px;
+}
+body, p {
+  font-family: 'Open Sans', sans-serif;
+}
+
+#header { grid-area: header; }
+#video { grid-area: video; }
+#signup { grid-area: signup; }
+footer { grid-area: footer; }
+#header-img{
+  height: auto;
+  max-width: 20%;
+}
+}
+#nav-bar{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: rgb(100,100,100);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  padding: 10px 20px;
+}
+.nav-link:hover {
+  color: crimson;
+  text-decoration: underline;
+}
+input[type="email"], input[type="password"] {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 250px;
+}
+#video{
+  width: 100%;
+  max-width: 560px;
+  aspect-ratio: 16/9;
+  justify-self: center;
+  align-self: center;
+}
+input[type="email"]:focus, input[type="password"]:focus {
+  border-color: crimson;
+  outline: none;
+  box-shadow: 0 0 5px rgba(220,20,60,0.5);
+}
+#submit {
+  background-color: crimson;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+#submit:hover {
+  background-color: darkred;
+}
+footer {
+  background: #222;
+  color: #eee;
+  text-align: center;
+  padding: 20px;
+}
+
+
+@media (max-width: 768px ){
+  #nav-bar{
+    flex-direction: column;
+  }
+  #nav-bar a {
+    margin: 10px 0;
+  }
+  #video {
+  max-width: 100%;
+  height: auto;
+}
+
+  #header-img{
+    max-width: 150px;
+  }
+  body {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "header"
+      "title"
+      "video"
+      "signup"
+      "footer";
+  }
+}
+#title{
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2.2rem;
+  text-align: center;
+  margin: 0;
+  padding: 10px; 
+  color: linen;
+  background: linear-gradient(90deg, crimson, darkred);
+  width: 100%;
+  letter-spacing: 2px;
+  border-radius: 10px;
+}
+.urban-edge, .passion {
+  color: red;
+  font-family: sans-serif;
+  font-size: 1.2rem;
+  font-style: bold;
+}
+#contact{
+  background: rgb(250,50,50,0.5);
+  border-radius: 2px;
+  box-shadow: 2px 2px 2px gray;
+}
+
